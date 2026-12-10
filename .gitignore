@@ -1,0 +1,35 @@
+# 의존성
+node_modules/
+
+# 빌드 결과물
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# 환경 변수
+.env
+.env.*
+!.env.example
+
+# 로그
+*.log
+npm-debug.log*
+
+# 에디터 · OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 도구가 만드는 로컬 파일
+.claude/
+.github/modernize/
+
+# AWS Amplify 로컬 파일
+amplify/#current-cloud-backend/
+amplify/.config/local-*
+amplify/team-provider-info.json
+amplifyconfiguration.json
+aws-exports.js
