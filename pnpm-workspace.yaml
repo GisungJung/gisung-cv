@@ -1,0 +1,4 @@
+# esbuild(vite 의존성)의 설치 스크립트 실행을 허용한다.
+# 허용하지 않으면 최신 pnpm은 설치 단계에서 ERR_PNPM_IGNORED_BUILDS로 실패한다.
+allowBuilds:
+  esbuild: true
