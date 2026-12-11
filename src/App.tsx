@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { resume, type Career, type Project } from './data/resume';
+import ChatWidget from './ChatWidget';
 import ProjectDetail from './ProjectDetail';
 import ProjectModal from './ProjectModal';
 
@@ -242,6 +243,7 @@ export default function App() {
       </main>
 
       <ProjectModal project={project} onClose={close} />
+      <ChatWidget />
     </div>
   );
 }

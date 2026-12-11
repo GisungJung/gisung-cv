@@ -33,3 +33,7 @@ amplify/.config/local-*
 amplify/team-provider-info.json
 amplifyconfiguration.json
 aws-exports.js
+
+# Python
+__pycache__/
+*.pyc
