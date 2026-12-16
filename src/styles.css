@@ -301,12 +301,14 @@ html:has(.modal[open]) { overflow: hidden; }
 
 /* ---------- 인쇄 / PDF ---------- */
 @media print {
-  @page { size: A4; margin: 12mm 13mm; }
+  /* 좌우 여백은 @page 가 아니라 .layout 안쪽 여백으로 준다.
+     인쇄 창에서 여백을 "없음"으로 두면 @page 여백이 무시되어 내용이 종이 끝에 붙고 잘리기 때문이다. */
+  @page { size: A4; margin: 12mm 0; }
   html, body { width: auto; height: auto; overflow: visible !important; }
   body { font-size: 9.5pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .no-print { display: none !important; }
   .print-only { display: block; }
-  .layout { display: block; min-height: 0; }
+  .layout { display: block; min-height: 0; padding: 0 13mm; }
 
   /* 머리말: 사진 | 이름·직함 | 연락처 를 한 줄로 */
   .sidebar {
